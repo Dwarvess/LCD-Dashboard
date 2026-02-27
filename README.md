@@ -1,4 +1,4 @@
-# Steampunk LCD PC Monitor ⚙️
+# LCD PC Monitor ⚙️
 
 This project is a hardware/software integration that transmits real-time PC data (active media playback, system time, and live weather) to an Arduino via serial communication, displaying it on an I2C 16x2 LCD screen.
 
@@ -17,4 +17,5 @@ This project is a hardware/software integration that transmits real-time PC data
 ## 💻 Software Requirements & Setup
 To run the Python script on your PC, install the following libraries:
 ```bash
+
 pip install requests winsdk pyserial
