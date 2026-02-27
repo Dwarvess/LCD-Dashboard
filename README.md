@@ -19,3 +19,10 @@ To run the Python script on your PC, install the following libraries:
 ```bash
 
 pip install requests winsdk pyserial
+
+## 🧊 3D Enclosure Design
+The 3D case featured in this project was not designed by me. All credits for the 3D modeling go to the original talented designer. 
+
+- **Designer:** [3D maker / @r.meurs]
+- **Original Source:** [https://makerworld.com/tr/@r.meurs]
+- **Files:** You can find the `.stl` files in this repository or download them directly from the original source.
